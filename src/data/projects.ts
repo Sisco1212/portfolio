@@ -120,7 +120,7 @@ export const projects: Project[] = [
     ],
     screenshots: [],
     github: "github.com/agrovest-app/agrovest-frontend",
-    demo: "https://www.agro-vest.com/",
+    demo: "https://agrovestllc.com/",
     client: "Agrovest",
   },
   {

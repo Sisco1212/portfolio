@@ -1397,7 +1397,7 @@ h6 {
   background: #08162B;
 }
 
-@media (max-width: 767px) {
+@media (max-width: 998px) {
   .featured-project {
     position: relative;
     top: auto;

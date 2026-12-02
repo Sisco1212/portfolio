@@ -14,8 +14,8 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 const featuredSlugs = [
   "subverse",
   "animatrix",
-  "barbershop",
   "agrovest",
+  "barbershop",
   "the-fall",
   "quizyn",
 ];
